@@ -1,0 +1,7 @@
+/home/vasanth/l0hith/aug/open5gs-nwdaf/build/CMakeFiles/open5gs-nwdafd.dir
+/home/vasanth/l0hith/aug/open5gs-nwdaf/build/CMakeFiles/edit_cache.dir
+/home/vasanth/l0hith/aug/open5gs-nwdaf/build/CMakeFiles/rebuild_cache.dir
+/home/vasanth/l0hith/aug/open5gs-nwdaf/build/CMakeFiles/list_install_components.dir
+/home/vasanth/l0hith/aug/open5gs-nwdaf/build/CMakeFiles/install.dir
+/home/vasanth/l0hith/aug/open5gs-nwdaf/build/CMakeFiles/install/local.dir
+/home/vasanth/l0hith/aug/open5gs-nwdaf/build/CMakeFiles/install/strip.dir

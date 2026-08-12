@@ -1,0 +1,23 @@
+[Unit]
+Description=Open5GS NWDAF — 3GPP Rel-17 Network Data Analytics Function
+Documentation=https://github.com/l0hith1725/open5gs-nwdaf
+After=network.target open5gs-nrfd.service open5gs-amfd.service open5gs-smfd.service
+Wants=open5gs-nrfd.service
+
+[Service]
+Type=simple
+User=root
+ExecStartPre=/usr/local/bin/alias_loopback.sh
+ExecStart=/usr/local/bin/open5gs-nwdafd /etc/open5gs-nwdaf/nwdaf.conf
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=open5gs-nwdaf
+
+# Allow reading /proc and /sys
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_SYS_PTRACE
+AmbientCapabilities=CAP_NET_ADMIN
+
+[Install]
+WantedBy=multi-user.target
